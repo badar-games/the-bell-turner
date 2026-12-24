@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Bell Turner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A five-minute rhythm game. Tap when the light reaches the tool, carve a song into five bronze bells, then ring them at midnight. Free, in your browser.">
+<meta name="theme-color" content="#0b0806">
+<meta property="og:type" content="website"><meta property="og:title" content="The Bell Turner"><meta property="og:description" content="Carve a song into five bronze bells, then ring them at midnight. A five-minute rhythm game, free in your browser.">
+<meta property="og:image" content="https://badar-games.github.io/the-bell-turner/cover.jpg"><meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{color-scheme:dark}
+body{background:#0b0806;color:#f4ede4;font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.hero{position:relative;min-height:min(100svh,1100px);display:grid;align-items:end;isolation:isolate}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,8,6,.15),rgba(11,8,6,0) 34%,rgba(11,8,6,.82) 82%,#0b0806)}
+.wrap{width:100%;max-width:1160px;margin-inline:auto;padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}
+.hero .wrap{padding-bottom:clamp(28px,6vh,72px)}
+h1{font-weight:250;font-size:clamp(32px,6.4vw,84px);letter-spacing:.15em;margin-right:-.15em;text-transform:uppercase;line-height:1.14;text-wrap:balance}
+.lead{margin-top:16px;max-width:34em;font-size:clamp(18px,1.7vw,22px);line-height:1.5}
+.go{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.go a{display:inline-flex;align-items:center;height:56px;padding:0 32px;border-radius:28px;font-size:18px;font-weight:600;text-decoration:none}
+.play{background:#ffd08a;color:#1c1006}.see{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+a:focus-visible{outline:3px solid #ffe6bd;outline-offset:3px}
+section{padding-block:clamp(44px,7vw,96px)}
+h2{font-weight:300;font-size:clamp(25px,3vw,38px);line-height:1.2;text-wrap:balance}
+video{display:block;width:100%;aspect-ratio:16/9;margin-top:26px;border-radius:20px;background:#000}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:30px 44px;margin-top:30px}
+.how b{display:block;font-weight:600;font-size:19px;margin-bottom:6px;color:#ffd9a0}
+.made{background:#120d09;border-top:1px solid rgba(255,255,255,.08)}.made p{max-width:44em;margin-top:16px}
+footer{padding-block:28px 44px;font-size:15px;opacity:.75}
+@media(max-width:700px){.hero img{object-position:40% 0}.hero:after{background:linear-gradient(180deg,rgba(11,8,6,.1),rgba(11,8,6,.15) 36%,rgba(11,8,6,.86) 62%,#0b0806 96%)}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="hero.jpg" width="1920" height="1080" alt="A bronze bell on a lathe, half raw and half polished, sparks flying from the tool, a bronze ibex watching.">
+  <div class="wrap">
+    <h1>The Bell Turner</h1>
+    <p class="lead">Tap when the light reaches the tool and carve a song into five bronze bells. At midnight you ring them, and a silent valley wakes up.</p>
+    <div class="go"><a class="play" href="play/">Play now</a><a class="see" href="#trailer">Watch the trailer</a></div>
+  </div>
+</header>
+<section id="trailer"><div class="wrap"><h2>Half a minute of it</h2><video controls preload="metadata" playsinline poster="poster.jpg" src="trailer.mp4"></video></div></section>
+<section><div class="wrap"><h2>One tap, five bells</h2><div class="how">
+  <div><b>Nothing to learn first</b>The lathe stops at the first three lights and waits for your finger. After that, the music carries you.</div>
+  <div><b>Your song stays in the metal</b>What the tool has passed turns to gold. A bell carved well has a clear voice, a rough one growls.</div>
+  <div><b>Then midnight</b>You ring the five bells you made. Nobody can fail: how you play decides how much of the valley lights up.</div>
+</div></div></section>
+<section class="made"><div class="wrap"><h2>Who made it</h2>
+  <p>Directed by Badar. Rules, code, 3D, music and every sound by Claude (Anthropic). The six bronze statues were sculpted with Hyper3D Rodin. No samples: the bells, the iron, the strings and the voices are computed in your browser when the game starts.</p>
+  <p>Five minutes, free, no account, no tracking. Phone, tablet or computer: one finger, one click or one key. Best with headphones.</p>
+</div></section>
+<footer><div class="wrap">December 2026. <a href="https://github.com/badar-games/the-bell-turner">Source and licences</a></div></footer>
+</body>
+</html>
