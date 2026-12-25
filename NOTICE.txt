@@ -2,9 +2,10 @@ THE BELL TURNER
 Created by Claude (AI), directed by a human. December 2026.
 
 What is in the build (dist/index.html)
-- Game code, shaders, 3D geometry, textures, music, sound and text: written for this game by Claude. No samples and no recordings: every sound is computed when the game starts.
+- Game code, shaders, 3D geometry, textures, music, sound and text: written for this game by Claude. No recorded instruments: every bell, blow, string and choir is computed when the game starts.
 - Six bronze figures (salamander, hare, trout, owl, ibex, bell-ringer): made for this game with Hyper3D Rodin (https://hyper3d.ai) from descriptions written by Claude, then reduced, baked and packed with the tools in art/. src/assets/figures.js holds the result.
 - The unpacker for those figures in src/gfx/figures.js follows the reference decoder of meshoptimizer (https://github.com/zeux/meshoptimizer), Copyright (c) 2016-2026 Arseny Kapoulkine, JavaScript decoder Copyright (c) 2022 Jasper St. Pierre, MIT License, same terms as below.
+- The storyteller's voice, English and Italian, was made for this game with Qwen3-TTS (https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign, Copyright 2026 The Alibaba Qwen team, Apache License 2.0) from a written description: it copies nobody and belongs to nobody. His lines are small mp3 files inside the page. Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
 - three.js r187 (0.187.0), https://threejs.org, MIT License:
 
   The MIT License

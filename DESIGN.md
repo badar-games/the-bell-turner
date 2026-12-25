@@ -15,5 +15,5 @@ A valley in the Alps, winter. The tower has been silent for years. Five raw bell
 
 ## Look and sound
 - Realistic bronze, one warm lamp, cold window light, snow. Interface: few translucent elements, one short line at a time, readable on a phone in sunlight.
-- Everything is computed when the game starts: bells by modal synthesis, iron, low strings, horns, men's voices, a very large drum. No samples. The six bronze figures are the only things made outside the code (Hyper3D Rodin).
+- Everything is computed when the game starts: bells by modal synthesis, iron, low strings, horns, men's voices, a very large drum. No recorded instruments. A storyteller says the few words on the screen, in English or Italian: an invented voice (Qwen3-TTS), so that nobody has to read while they play. The six bronze figures are the only things made outside the code (Hyper3D Rodin).
 - One file, no network, steps its own quality down on weak devices, pauses when hidden, respects reduced motion.

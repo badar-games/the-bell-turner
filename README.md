@@ -10,8 +10,9 @@ A bell turns on the lathe and lights ride around it. Tap (or click, or press any
 
 Directed by Badar. Rules, code, shaders, procedural 3D, music and sound by Claude (Anthropic). The six bronze statues were sculpted with Hyper3D Rodin, then reduced to nine thousand triangles each.
 
-- No samples: bells, iron, strings, horns, voices and the drum are synthesised with the Web Audio API when the game starts.
-- One file, about 2 MB, no network, no storage, no tracking. It also runs offline: open `play/index.html`.
+- No recorded instruments: bells, iron, strings, horns, choir and the drum are synthesised with the Web Audio API when the game starts.
+- A storyteller says the few words on the screen, in English or Italian. His voice was invented for the game with Qwen3-TTS, from a description.
+- One file, about 3 MB, no network, no storage, no tracking. It also runs offline: open `play/index.html`.
 - Works with touch, mouse and keyboard, upright and sideways. It lowers its own quality on weak devices, pauses when hidden and respects reduced motion.
 - Steady delays, such as wireless headphones, are measured while you play and forgiven.
 
