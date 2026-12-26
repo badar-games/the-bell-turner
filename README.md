@@ -8,7 +8,7 @@ A bell turns on the lathe and lights ride around it. Tap (or click, or press any
 
 ## How it was made
 
-Directed by Badar. Rules, code, shaders, procedural 3D, music and sound by Claude (Anthropic). The six bronze statues were sculpted with Hyper3D Rodin, then reduced to nine thousand triangles each.
+Directed by Rintocco. Rules, code, shaders, procedural 3D, music and sound by Claude (Anthropic). The six bronze statues were sculpted with Hyper3D Rodin, then reduced to nine thousand triangles each.
 
 - No recorded instruments: bells, iron, strings, horns, choir and the drum are synthesised with the Web Audio API when the game starts.
 - A storyteller says the few words on the screen, in English or Italian. His voice was invented for the game with Qwen3-TTS, from a description.
