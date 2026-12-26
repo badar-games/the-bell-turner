@@ -1,6 +1,6 @@
 # The Bell Turner
 
-A five-minute rhythm game for the browser. **[Play](https://badar-games.github.io/the-bell-turner/play/)** · **[Trailer](https://badar-games.github.io/the-bell-turner/#trailer)**
+A five-minute rhythm game for the browser. **[Play](https://rintocco.github.io/the-bell-turner/play/)** · **[Trailer](https://rintocco.github.io/the-bell-turner/#trailer)**
 
 ![A bronze bell on a lathe, half raw and half polished](cover.jpg)
 
